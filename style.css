@@ -1,0 +1,130 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+  font-family: "Cardo", serif;
+  color: #222;
+  background: linear-gradient(360deg, #cab4c9, #70669c, rgb(145, 161, 146), rgb(156, 141, 143), rgb(165, 165, 137), rgb(59, 32, 32), rgb(59, 58, 58));
+
+}
+
+/* Navbar */
+.nav {
+  display: flex;
+  justify-content: end;
+  align-items: end;
+  padding: 15px 0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav a {
+  color: white;
+  font-weight: bold;
+  margin: 0 30px;
+  font-size: 15px;
+  font-family: "Fraunces", serif;
+  text-decoration: none;
+  transition: all 0.3s ease;
+
+}
+
+.nav a:hover {
+  background: #333;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.backg {
+  width: 95%;
+  height: 600px;
+  margin: 30px;
+  justify-content: center;
+  align-items: center;
+}
+
+.bi {
+  margin: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin: 50px 0 20px;
+  font-family: "Fraunces", serif;
+  font-size: 36px;
+  color: white;
+}
+
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  background-color: #f7f5f5;
+  gap: 40px;
+  padding: 40px;
+}
+
+
+.naruto,
+.demon,
+.jjk,
+.deathnote,
+.bleach,
+.onepunch,
+.onepiece,
+.aot {
+  width: 300px;
+  height: 350px;
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.naruto:hover,
+.demon:hover,
+.bleach:hover,
+.aot:hover,
+.deathnote:hover,
+.jjk:hover,
+.onepiece:hover,
+.onepunch:hover {
+  transform: translateY(-10px);
+  box-shadow: 5px 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+h2 {
+  font-family: "Fraunces", serif;
+  color: #444;
+}
+
+p {
+  text-align: center;
+  line-height: 25px;
+  font-family: "Cardo", serif;
+  color: #555;
+}
+
+footer {
+  color: black;
+  font-weight: bold;
+
+}
+
+.ms-3 bi {
+  color: black;
+  font-weight: bold;
+  width: 20px;
+  height: 20px;
+  margin: 0 30px;
+  font-size: 15px;
+  font-family: "Fraunces", serif;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
